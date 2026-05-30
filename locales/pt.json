@@ -1,0 +1,358 @@
+{
+  "meta": {
+    "title": "Flávio Policarpo | Dev Full Stack",
+    "description": "Portfólio de Flávio Policarpo, Dev Full Stack formado em Análise e Desenvolvimento de Sistemas e pós-graduado em Engenharia de Software, com experiência em sistemas corporativos, integrações, cloud, automações, IA com Python e produtos digitais."
+  },
+  "skipLink": "Ir para o conteúdo",
+  "brand": {
+    "name": "Flávio StackOS",
+    "tagline": "Central de Engenharia para Sistemas Críticos",
+    "role": "Dev Full Stack"
+  },
+  "nav": {
+    "overview": "Visão geral",
+    "coreSystems": "Sistemas Core",
+    "stackMatrix": "Stack Matrix",
+    "deployments": "Experiências",
+    "caseLogs": "Cases",
+    "architectureMap": "Arquitetura",
+    "aiLayer": "Camada de IA",
+    "contactSignal": "Contato",
+    "cta": "Falar comigo",
+    "menuOpen": "Abrir menu",
+    "menuClose": "Fechar menu"
+  },
+  "hero": {
+    "headline": "Dev Full Stack para sistemas que não podem sair de órbita.",
+    "subheadline": "Sou Flávio, formado em Análise e Desenvolvimento de Sistemas e pós-graduado em Engenharia de Software. Atuo na construção de sistemas corporativos, integrações, automações, produtos digitais e soluções com IA, com experiência em ambientes como SESAP-RN, ZapISP e atualmente Claro.",
+    "cta": {
+      "explore": "Explorar StackOS",
+      "experience": "Ver experiências",
+      "project": "Solicitar projeto",
+      "contact": "Entrar em contato"
+    },
+    "status": {
+      "role": "Role",
+      "roleValue": "Dev Full Stack",
+      "api": "API Status",
+      "apiValue": "Online",
+      "queue": "Queue Workers",
+      "queueValue": "Running",
+      "cloud": "Cloud Deploy",
+      "cloudValue": "Stable",
+      "ai": "AI Layer",
+      "aiValue": "Active",
+      "critical": "Critical Systems",
+      "criticalValue": "Monitored",
+      "health": "Stack Health",
+      "healthValue": "Stable",
+      "integrations": "Integrations",
+      "integrationsValue": "Active",
+      "company": "Current Company",
+      "companyValue": "Claro"
+    }
+  },
+  "positioning": {
+    "title": "Da ideia ao sistema em produção.",
+    "description": "Ajudo empresas e clientes a transformar processos, ideias e problemas complexos em sistemas web, APIs, dashboards, automações e produtos digitais prontos para uso real.",
+    "companies": {
+      "title": "Para empresas",
+      "description": "Atuação em desenvolvimento full stack, evolução de sistemas legados, integrações, sustentação, arquitetura, cloud, APIs e melhoria de processos internos."
+    },
+    "freelance": {
+      "title": "Para freelas e projetos",
+      "description": "Criação de sistemas sob medida, landing pages, dashboards, automações, integrações com APIs, soluções com IA e produtos digitais com foco em resultado."
+    }
+  },
+  "metrics": {
+    "items": [
+      "Dev Full Stack",
+      "Sistemas corporativos",
+      "Integrações críticas",
+      "Experiência em saúde pública, software house e telecom",
+      "Backend, frontend, cloud e IA",
+      "Formação em Análise e Desenvolvimento de Sistemas",
+      "Pós-graduação em Engenharia de Software",
+      "Foco em código limpo e escalável"
+    ]
+  },
+  "coreSystems": {
+    "title": "Core Systems",
+    "subtitle": "Módulos de engenharia para construir, integrar e evoluir sistemas complexos.",
+    "modules": [
+      {
+        "name": "Backend Core",
+        "description": "APIs REST, autenticação, regras de negócio, jobs, filas, cache, integrações e serviços escaláveis."
+      },
+      {
+        "name": "Frontend Experience",
+        "description": "Interfaces com Vue.js, dashboards, tabelas, filtros, formulários e experiências responsivas."
+      },
+      {
+        "name": "Integration Engine",
+        "description": "Integrações entre sistemas, ERPs, APIs externas, OAuth2, sincronização de dados e automações."
+      },
+      {
+        "name": "Cloud & DevOps Layer",
+        "description": "Docker, AWS, Redis, filas, logs, monitoramento, deploys e ambientes organizados."
+      },
+      {
+        "name": "Architecture Mode",
+        "description": "SOLID, DDD, Clean Architecture, Service Layer, Repository Pattern e organização de código para manutenção de longo prazo."
+      },
+      {
+        "name": "Business Logic System",
+        "description": "Capacidade de entender regras complexas e transformar processos reais em sistemas confiáveis."
+      },
+      {
+        "name": "AI Automation Layer",
+        "description": "Uso de Python e IA para criar automações, processar informações, consumir APIs inteligentes e desenvolver soluções que aumentam produtividade."
+      }
+    ]
+  },
+  "aiLayer": {
+    "title": "IA aplicada para resolver problemas reais.",
+    "description": "Além do desenvolvimento full stack, também trabalho com Python e soluções baseadas em IA para automações, análise de informações, integração com APIs inteligentes e criação de fluxos mais produtivos.",
+    "cards": [
+      "Automações com Python",
+      "Consumo de APIs de IA",
+      "Processamento e análise de dados",
+      "Geração de resumos e respostas inteligentes",
+      "Integração de IA com sistemas web",
+      "Protótipos e produtos com IA aplicada"
+    ]
+  },
+  "stackMatrix": {
+    "title": "Stack Matrix",
+    "subtitle": "Tecnologias e práticas que sustentam sistemas em produção.",
+    "radarTitle": "Áreas de atuação",
+    "radarAxes": ["Backend", "Frontend", "Cloud", "Integrações", "Arquitetura", "IA"],
+    "categories": [
+      {
+        "title": "Backend",
+        "description": "Desenvolvimento de APIs, regras de negócio, autenticação, jobs, filas e integrações.",
+        "tags": ["PHP", "Laravel", "Node.js", "NestJS", "Python", "Flask", "Django", "APIs REST", "OAuth2", "Jobs", "Queues", "RabbitMQ", "Kafka"]
+      },
+      {
+        "title": "Frontend",
+        "description": "Criação de interfaces web, dashboards, formulários, tabelas, filtros e experiências responsivas.",
+        "tags": ["Vue.js", "Vue 3", "Vue 2", "JavaScript", "TypeScript", "HTML5", "CSS3", "Bootstrap", "Vuetify", "Tailwind CSS"]
+      },
+      {
+        "title": "Banco de dados",
+        "description": "Modelagem, consultas, persistência, performance e organização de dados.",
+        "tags": ["MySQL", "PostgreSQL", "Redis", "MongoDB"]
+      },
+      {
+        "title": "Cloud & DevOps",
+        "description": "Ambientes, deploys, containers, filas, armazenamento e monitoramento.",
+        "tags": ["Docker", "Docker Compose", "AWS EC2", "S3", "SQS", "CloudWatch", "Linux", "CI/CD"]
+      },
+      {
+        "title": "Arquitetura",
+        "description": "Organização de código, separação de responsabilidades e manutenção de longo prazo.",
+        "tags": ["SOLID", "DDD", "Clean Architecture", "Repository Pattern", "Service Layer", "Microsserviços", "Mensageria"]
+      },
+      {
+        "title": "IA & Automações",
+        "description": "Uso de Python e IA para automações, produtividade, processamento de dados e soluções inteligentes.",
+        "tags": ["Python", "APIs de IA", "Automações", "Processamento de dados", "Resumos inteligentes"]
+      },
+      {
+        "title": "Ferramentas",
+        "description": "Ferramentas usadas no dia a dia para versionamento, documentação, testes de API e colaboração.",
+        "tags": ["Git", "GitHub", "GitLab", "Azure DevOps", "Postman", "Swagger"]
+      }
+    ]
+  },
+  "deployments": {
+    "title": "Deployments",
+    "subtitle": "Trajetória em ambientes críticos, corporativos e de alta escala.",
+    "labels": {
+      "deliverables": "Principais entregas",
+      "stack": "Stack",
+      "current": "Atual"
+    },
+    "items": [
+      {
+        "company": "SESAP-RN",
+        "title": "Sistemas críticos para saúde pública",
+        "period": "set de 2021 — ago de 2023",
+        "model": "Presencial",
+        "description": "Desenvolvimento Full Stack em projetos estratégicos da Secretaria de Saúde do RN, com foco em gestão pública, processos internos e fluxos críticos da saúde.",
+        "deliverables": [
+          "Sistemas web com PHP, Laravel e interfaces responsivas.",
+          "Projetos como Regulação de Cirurgias e SADP.",
+          "APIs REST, modelagem de dados e funcionalidades para processos internos.",
+          "Colaboração com equipes técnicas e administrativas em demandas reais."
+        ],
+        "stack": "PHP, Laravel, JavaScript, MySQL, APIs REST, sistemas públicos, regras de negócio."
+      },
+      {
+        "company": "ZapISP",
+        "title": "Software house, integrações e automações",
+        "period": "jun de 2023 — out de 2025",
+        "model": "Híbrido",
+        "description": "Desenvolvimento e evolução de sistemas para provedores de internet, com foco em integrações, automações, microsserviços e eficiência operacional.",
+        "deliverables": [
+          "Desenvolvimento com PHP, CodeIgniter, Laravel, Node.js e NestJS.",
+          "Integrações com ERPs: Hubsoft, IXC, SGP, MKSolution e Voalle.",
+          "Mensageria, cache, filas, monitoramento e automações.",
+          "Refatoração de módulos críticos com SOLID, DDD e Clean Architecture."
+        ],
+        "stack": "PHP, Laravel, CodeIgniter, Node.js, NestJS, RabbitMQ, AWS SQS, Redis, APIs REST, n8n, MySQL, AWS CloudWatch."
+      },
+      {
+        "company": "Claro",
+        "title": "Ambiente corporativo de grande escala",
+        "period": "ago de 2025 — atual",
+        "model": "Remoto",
+        "description": "Evolução técnica do ModosWeb — sistema de recuperação, processamento e gestão de tickets, com foco em confiabilidade, escalabilidade e melhoria contínua.",
+        "deliverables": [
+          "Participação desde a concepção: organização técnica, fluxos e arquitetura.",
+          "Apps web com PHP, Laravel, Vue.js 3, MySQL, Redis, Docker Sail e CI/CD.",
+          "DDD, camadas, modularização, services, repositories e regras de negócio.",
+          "Integração entre módulos, microsserviços, filas, Kafka/Queues e serviços externos.",
+          "Apoio técnico ao time em fluxos, regras de negócio e evolução do sistema."
+        ],
+        "stack": "PHP, Laravel, Vue.js 3, MySQL, Redis, Docker, Kafka, Queues, Azure, CI/CD, DDD, arquitetura em camadas.",
+        "current": true
+      }
+    ]
+  },
+  "caseLogs": {
+    "title": "Case Logs",
+    "subtitle": "Registros de projetos e impacto em ambientes reais.",
+    "labels": {
+      "context": "Contexto",
+      "challenge": "Desafio",
+      "solution": "Solução",
+      "technologies": "Tecnologias",
+      "impact": "Impacto"
+    },
+    "items": [
+      {
+        "name": "Sistemas de saúde pública — SESAP-RN",
+        "context": "Projetos ligados a processos críticos da saúde pública.",
+        "challenge": "Trabalhar com regras de negócio complexas, rastreabilidade, fluxos operacionais e grande responsabilidade institucional.",
+        "solution": "Desenvolvimento e evolução de sistemas web, módulos internos, integrações, dashboards e funcionalidades para apoiar processos públicos.",
+        "technologies": "Laravel, Vue.js, MySQL, Docker, APIs REST.",
+        "impact": "Contribuição para sistemas utilizados em contexto estratégico e operacional."
+      },
+      {
+        "name": "Automações e integrações — ZapISP",
+        "context": "Ambiente de software house com demandas variadas e integrações entre sistemas.",
+        "challenge": "Criar soluções flexíveis para comunicação entre plataformas, ERPs, APIs e processos internos.",
+        "solution": "Desenvolvimento full stack, APIs, automações, mensageria, microsserviços e melhorias em fluxos existentes.",
+        "technologies": "Laravel, Node.js/NestJS, RabbitMQ, Redis, MySQL, APIs.",
+        "impact": "Maior eficiência operacional, automação de processos e redução de trabalho manual."
+      },
+      {
+        "name": "Sistemas corporativos — Claro",
+        "context": "Ambiente corporativo de grande porte.",
+        "challenge": "Trabalhar com sistemas que exigem organização, estabilidade, clareza técnica e manutenção contínua.",
+        "solution": "Atuação em desenvolvimento, correções, melhorias, integrações e evolução de sistemas.",
+        "technologies": "PHP, Laravel, Vue.js, SQL, Git, Docker e ferramentas corporativas.",
+        "impact": "Contribuição para sustentação e evolução de soluções em ambiente empresarial."
+      },
+      {
+        "name": "IA aplicada com Python",
+        "context": "Uso de Python e IA para criar soluções inteligentes e automações.",
+        "challenge": "Automatizar tarefas, processar informações e integrar inteligência artificial a fluxos digitais.",
+        "solution": "Criação de scripts, protótipos, integrações com APIs de IA e automações orientadas a produtividade.",
+        "technologies": "Python, APIs de IA, automações, processamento de dados.",
+        "impact": "Aumento de produtividade, redução de tarefas manuais e criação de soluções mais inteligentes."
+      }
+    ]
+  },
+  "architecture": {
+    "title": "Architecture Map",
+    "subtitle": "Fluxo de responsabilidades em sistemas bem organizados.",
+    "description": "Minha forma de trabalhar busca separar responsabilidades, reduzir acoplamento e criar sistemas mais fáceis de evoluir. Código bom não é apenas o que funciona hoje, mas o que continua compreensível, testável e sustentável amanhã.",
+    "layers": [
+      "User Interface",
+      "API Layer",
+      "Service Layer",
+      "Domain Rules",
+      "Repository",
+      "Database",
+      "Queue / Jobs / Logs / Cloud",
+      "AI / Automation Layer"
+    ]
+  },
+  "problems": {
+    "title": "Problemas que eu resolvo",
+    "subtitle": "Desafios comuns em sistemas que precisam evoluir.",
+    "items": [
+      "Sistemas lentos e difíceis de manter",
+      "Integrações manuais",
+      "Regras de negócio espalhadas",
+      "Processos presos em planilhas",
+      "Falta de rastreabilidade",
+      "APIs desorganizadas",
+      "Deploys confusos",
+      "Falta de visão técnica do produto",
+      "Código difícil de evoluir",
+      "Falta de padronização entre módulos",
+      "Tarefas repetitivas que poderiam ser automatizadas",
+      "Ideias que precisam virar MVP ou produto real"
+    ],
+    "closing": "Meu trabalho é transformar esse caos em software organizado, escalável e útil para o negócio."
+  },
+  "education": {
+    "title": "Base técnica",
+    "subtitle": "Formação acadêmica e experiência de mercado.",
+    "items": [
+      {
+        "title": "Análise e Desenvolvimento de Sistemas",
+        "description": "Formação com base em lógica, desenvolvimento web, banco de dados, engenharia de software e construção de aplicações."
+      },
+      {
+        "title": "Pós-graduação em Engenharia de Software",
+        "description": "Aprofundamento em arquitetura, qualidade, manutenção, organização de código, processos de desenvolvimento e evolução de sistemas."
+      },
+      {
+        "title": "Experiência real de mercado",
+        "description": "Atuação prática em ambientes como SESAP-RN, ZapISP e Claro, lidando com sistemas corporativos, integrações, regras complexas e aplicações de alto impacto."
+      }
+    ]
+  },
+  "freelance": {
+    "title": "Também transformo ideias em produtos digitais.",
+    "description": "Se você precisa tirar uma ideia do papel, automatizar um processo, criar uma landing page, desenvolver um sistema, integrar ferramentas ou usar IA para ganhar produtividade, posso ajudar a transformar isso em uma solução clara, funcional e pronta para evoluir.",
+    "services": [
+      "Landing pages profissionais",
+      "Sistemas web sob medida",
+      "Dashboards administrativos",
+      "APIs e integrações",
+      "Automações com Python",
+      "Soluções com IA",
+      "Integrações com WhatsApp, n8n ou ferramentas externas",
+      "MVPs e produtos digitais"
+    ],
+    "cta": "Solicitar orçamento"
+  },
+  "contact": {
+    "title": "Vamos construir algo sólido, escalável e pronto para crescer?",
+    "description": "Estou aberto a conversas estratégicas sobre novas oportunidades em empresas, parcerias e projetos freelance, especialmente quando envolvem desenvolvimento full stack, integrações, automações, sistemas corporativos, cloud, IA e produtos digitais. Atualmente sigo atuando na Claro, mas mantenho abertura para projetos e oportunidades que façam sentido profissionalmente.",
+    "cta": {
+      "contact": "Entrar em contato",
+      "linkedin": "Ver LinkedIn",
+      "github": "Ver GitHub",
+      "cv": "Baixar currículo",
+      "quote": "Solicitar orçamento"
+    }
+  },
+  "footer": {
+    "tagline": "Construindo sistemas confiáveis para problemas reais.",
+    "email": "Email",
+    "whatsapp": "WhatsApp"
+  },
+  "status": {
+    "online": "Online",
+    "running": "Running",
+    "stable": "Stable",
+    "active": "Active",
+    "monitored": "Monitored"
+  }
+}

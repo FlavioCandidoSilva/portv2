@@ -1,0 +1,358 @@
+{
+  "meta": {
+    "title": "Flávio Policarpo | Full Stack Dev",
+    "description": "Portfolio of Flávio Policarpo, Full Stack Dev with a degree in Systems Analysis and Development and a postgraduate degree in Software Engineering, experienced in corporate systems, integrations, cloud, automations, AI with Python and digital products."
+  },
+  "skipLink": "Skip to content",
+  "brand": {
+    "name": "Flávio StackOS",
+    "tagline": "Engineering Command Center for Critical Systems",
+    "role": "Full Stack Dev"
+  },
+  "nav": {
+    "overview": "Overview",
+    "coreSystems": "Core Systems",
+    "stackMatrix": "Stack Matrix",
+    "deployments": "Deployments",
+    "caseLogs": "Case Logs",
+    "architectureMap": "Architecture Map",
+    "aiLayer": "AI Layer",
+    "contactSignal": "Contact Signal",
+    "cta": "Get in touch",
+    "menuOpen": "Open menu",
+    "menuClose": "Close menu"
+  },
+  "hero": {
+    "headline": "Full Stack Dev for systems that cannot drift off course.",
+    "subheadline": "I'm Flávio, a Full Stack Dev with a degree in Systems Analysis and Development and a postgraduate degree in Software Engineering. I build corporate systems, integrations, automations, digital products and AI-powered solutions, with experience in environments such as SESAP-RN, ZapISP and currently Claro.",
+    "cta": {
+      "explore": "Explore StackOS",
+      "experience": "View experience",
+      "project": "Request a project",
+      "contact": "Get in touch"
+    },
+    "status": {
+      "role": "Role",
+      "roleValue": "Full Stack Dev",
+      "api": "API Status",
+      "apiValue": "Online",
+      "queue": "Queue Workers",
+      "queueValue": "Running",
+      "cloud": "Cloud Deploy",
+      "cloudValue": "Stable",
+      "ai": "AI Layer",
+      "aiValue": "Active",
+      "critical": "Critical Systems",
+      "criticalValue": "Monitored",
+      "health": "Stack Health",
+      "healthValue": "Stable",
+      "integrations": "Integrations",
+      "integrationsValue": "Active",
+      "company": "Current Company",
+      "companyValue": "Claro"
+    }
+  },
+  "positioning": {
+    "title": "From idea to production-ready system.",
+    "description": "I help companies and clients turn processes, ideas and complex problems into web systems, APIs, dashboards, automations and digital products ready for real-world use.",
+    "companies": {
+      "title": "For companies",
+      "description": "Full stack development, legacy system evolution, integrations, maintenance, architecture, cloud, APIs and internal process improvement."
+    },
+    "freelance": {
+      "title": "For freelance and projects",
+      "description": "Custom systems, landing pages, dashboards, automations, API integrations, AI solutions and digital products focused on results."
+    }
+  },
+  "metrics": {
+    "items": [
+      "Full Stack Dev",
+      "Corporate systems",
+      "Critical integrations",
+      "Experience in public health, software house and telecom",
+      "Backend, frontend, cloud and AI",
+      "Degree in Systems Analysis and Development",
+      "Postgraduate in Software Engineering",
+      "Focus on clean, scalable code"
+    ]
+  },
+  "coreSystems": {
+    "title": "Core Systems",
+    "subtitle": "Engineering modules to build, integrate and evolve complex systems.",
+    "modules": [
+      {
+        "name": "Backend Core",
+        "description": "REST APIs, authentication, business rules, jobs, queues, cache, integrations and scalable services."
+      },
+      {
+        "name": "Frontend Experience",
+        "description": "Vue.js interfaces, dashboards, tables, filters, forms and responsive experiences."
+      },
+      {
+        "name": "Integration Engine",
+        "description": "System integrations, ERPs, external APIs, OAuth2, data synchronization and automations."
+      },
+      {
+        "name": "Cloud & DevOps Layer",
+        "description": "Docker, AWS, Redis, queues, logs, monitoring, deploys and organized environments."
+      },
+      {
+        "name": "Architecture Mode",
+        "description": "SOLID, DDD, Clean Architecture, Service Layer, Repository Pattern and code organization for long-term maintenance."
+      },
+      {
+        "name": "Business Logic System",
+        "description": "Ability to understand complex rules and turn real processes into reliable systems."
+      },
+      {
+        "name": "AI Automation Layer",
+        "description": "Python and AI to create automations, process information, consume intelligent APIs and build productivity solutions."
+      }
+    ]
+  },
+  "aiLayer": {
+    "title": "Applied AI for real-world problems.",
+    "description": "Beyond full stack development, I also work with Python and AI-based solutions for automations, information analysis, intelligent API integration and more productive workflows.",
+    "cards": [
+      "Python automations",
+      "AI API consumption",
+      "Data processing and analysis",
+      "Smart summaries and responses",
+      "AI integration with web systems",
+      "Prototypes and applied AI products"
+    ]
+  },
+  "stackMatrix": {
+    "title": "Stack Matrix",
+    "subtitle": "Technologies and practices that power production systems.",
+    "radarTitle": "Areas of expertise",
+    "radarAxes": ["Backend", "Frontend", "Cloud", "Integrations", "Architecture", "AI"],
+    "categories": [
+      {
+        "title": "Backend",
+        "description": "API development, business rules, authentication, jobs, queues and integrations.",
+        "tags": ["PHP", "Laravel", "Node.js", "NestJS", "Python", "Flask", "Django", "REST APIs", "OAuth2", "Jobs", "Queues", "RabbitMQ", "Kafka"]
+      },
+      {
+        "title": "Frontend",
+        "description": "Web interfaces, dashboards, forms, tables, filters and responsive experiences.",
+        "tags": ["Vue.js", "Vue 3", "Vue 2", "JavaScript", "TypeScript", "HTML5", "CSS3", "Bootstrap", "Vuetify", "Tailwind CSS"]
+      },
+      {
+        "title": "Database",
+        "description": "Modeling, queries, persistence, performance and data organization.",
+        "tags": ["MySQL", "PostgreSQL", "Redis", "MongoDB"]
+      },
+      {
+        "title": "Cloud & DevOps",
+        "description": "Environments, deploys, containers, queues, storage and monitoring.",
+        "tags": ["Docker", "Docker Compose", "AWS EC2", "S3", "SQS", "CloudWatch", "Linux", "CI/CD"]
+      },
+      {
+        "title": "Architecture",
+        "description": "Code organization, separation of concerns and long-term maintenance.",
+        "tags": ["SOLID", "DDD", "Clean Architecture", "Repository Pattern", "Service Layer", "Microservices", "Messaging"]
+      },
+      {
+        "title": "AI & Automations",
+        "description": "Python and AI for automations, productivity, data processing and intelligent solutions.",
+        "tags": ["Python", "AI APIs", "Automations", "Data processing", "Smart summaries"]
+      },
+      {
+        "title": "Tools",
+        "description": "Day-to-day tools for versioning, documentation, API testing and collaboration.",
+        "tags": ["Git", "GitHub", "GitLab", "Azure DevOps", "Postman", "Swagger"]
+      }
+    ]
+  },
+  "deployments": {
+    "title": "Deployments",
+    "subtitle": "Career path across critical, corporate and large-scale environments.",
+    "labels": {
+      "deliverables": "Key deliverables",
+      "stack": "Stack",
+      "current": "Current"
+    },
+    "items": [
+      {
+        "company": "SESAP-RN",
+        "title": "Critical systems for public health",
+        "period": "Sep 2021 — Aug 2023",
+        "model": "On-site",
+        "description": "Full Stack development on strategic projects for the Rio Grande do Norte Health Secretariat, focused on public management, internal processes and critical health workflows.",
+        "deliverables": [
+          "Web systems with PHP, Laravel and responsive interfaces.",
+          "Projects such as Surgery Regulation System and SADP.",
+          "REST APIs, data modeling and features for internal processes.",
+          "Collaboration with technical and administrative teams on real-world demands."
+        ],
+        "stack": "PHP, Laravel, JavaScript, MySQL, REST APIs, public systems, business rules."
+      },
+      {
+        "company": "ZapISP",
+        "title": "Software house, integrations and automations",
+        "period": "Jun 2023 — Oct 2025",
+        "model": "Hybrid",
+        "description": "Development and evolution of systems for internet providers, focused on integrations, automations, microservices and operational efficiency.",
+        "deliverables": [
+          "Development with PHP, CodeIgniter, Laravel, Node.js and NestJS.",
+          "Integrations with ERPs: Hubsoft, IXC, SGP, MKSolution and Voalle.",
+          "Messaging, cache, queues, monitoring and automations.",
+          "Refactoring of critical modules applying SOLID, DDD and Clean Architecture."
+        ],
+        "stack": "PHP, Laravel, CodeIgniter, Node.js, NestJS, RabbitMQ, AWS SQS, Redis, REST APIs, n8n, MySQL, AWS CloudWatch."
+      },
+      {
+        "company": "Claro",
+        "title": "Large-scale corporate environment",
+        "period": "Aug 2025 — present",
+        "model": "Remote",
+        "description": "Technical evolution of ModosWeb — ticket recovery, processing and management system, focused on reliability, scalability and continuous improvement.",
+        "deliverables": [
+          "Involvement from conception: technical organization, flows and architecture.",
+          "Web apps with PHP, Laravel, Vue.js 3, MySQL, Redis, Docker Sail and CI/CD.",
+          "DDD, layers, modularization, services, repositories and business rules.",
+          "Integration across modules, microservices, queues, Kafka/Queues and external services.",
+          "Technical support to the team on flows, business rules and system evolution."
+        ],
+        "stack": "PHP, Laravel, Vue.js 3, MySQL, Redis, Docker, Kafka, Queues, Azure, CI/CD, DDD, layered architecture.",
+        "current": true
+      }
+    ]
+  },
+  "caseLogs": {
+    "title": "Case Logs",
+    "subtitle": "Project records and impact in real environments.",
+    "labels": {
+      "context": "Context",
+      "challenge": "Challenge",
+      "solution": "Solution",
+      "technologies": "Technologies",
+      "impact": "Impact"
+    },
+    "items": [
+      {
+        "name": "Public health systems — SESAP-RN",
+        "context": "Projects related to critical public health processes.",
+        "challenge": "Working with complex business rules, traceability, operational flows and high institutional responsibility.",
+        "solution": "Development and evolution of web systems, internal modules, integrations, dashboards and features to support public processes.",
+        "technologies": "Laravel, Vue.js, MySQL, Docker, REST APIs.",
+        "impact": "Contribution to systems used in strategic and operational contexts."
+      },
+      {
+        "name": "Automations and integrations — ZapISP",
+        "context": "Software house environment with varied demands and system integrations.",
+        "challenge": "Creating flexible solutions for communication between platforms, ERPs, APIs and internal processes.",
+        "solution": "Full stack development, APIs, automations, messaging, microservices and improvements to existing flows.",
+        "technologies": "Laravel, Node.js/NestJS, RabbitMQ, Redis, MySQL, APIs.",
+        "impact": "Greater operational efficiency, process automation and reduced manual work."
+      },
+      {
+        "name": "Corporate systems — Claro",
+        "context": "Large corporate environment.",
+        "challenge": "Working with systems requiring organization, stability, technical clarity and continuous maintenance.",
+        "solution": "Development, fixes, improvements, integrations and system evolution.",
+        "technologies": "PHP, Laravel, Vue.js, SQL, Git, Docker and corporate tools.",
+        "impact": "Contribution to sustaining and evolving solutions in an enterprise environment."
+      },
+      {
+        "name": "Applied AI with Python",
+        "context": "Using Python and AI to create intelligent solutions and automations.",
+        "challenge": "Automating tasks, processing information and integrating artificial intelligence into digital workflows.",
+        "solution": "Scripts, prototypes, AI API integrations and productivity-oriented automations.",
+        "technologies": "Python, AI APIs, automations, data processing.",
+        "impact": "Increased productivity, reduced manual tasks and smarter solutions."
+      }
+    ]
+  },
+  "architecture": {
+    "title": "Architecture Map",
+    "subtitle": "Responsibility flow in well-organized systems.",
+    "description": "My approach seeks to separate responsibilities, reduce coupling and create systems that are easier to evolve. Good code isn't just what works today — it's what remains understandable, testable and sustainable tomorrow.",
+    "layers": [
+      "User Interface",
+      "API Layer",
+      "Service Layer",
+      "Domain Rules",
+      "Repository",
+      "Database",
+      "Queue / Jobs / Logs / Cloud",
+      "AI / Automation Layer"
+    ]
+  },
+  "problems": {
+    "title": "Problems I solve",
+    "subtitle": "Common challenges in systems that need to evolve.",
+    "items": [
+      "Slow, hard-to-maintain systems",
+      "Manual integrations",
+      "Scattered business rules",
+      "Processes stuck in spreadsheets",
+      "Lack of traceability",
+      "Disorganized APIs",
+      "Confusing deploys",
+      "Lack of technical product vision",
+      "Hard-to-evolve code",
+      "Lack of standardization across modules",
+      "Repetitive tasks that could be automated",
+      "Ideas that need to become MVP or real product"
+    ],
+    "closing": "My work is turning that chaos into organized, scalable software that serves the business."
+  },
+  "education": {
+    "title": "Technical foundation",
+    "subtitle": "Academic background and market experience.",
+    "items": [
+      {
+        "title": "Systems Analysis and Development",
+        "description": "Foundation in logic, web development, databases, software engineering and application building."
+      },
+      {
+        "title": "Postgraduate in Software Engineering",
+        "description": "Deep dive into architecture, quality, maintenance, code organization, development processes and system evolution."
+      },
+      {
+        "title": "Real market experience",
+        "description": "Hands-on work in environments such as SESAP-RN, ZapISP and Claro, dealing with corporate systems, integrations, complex rules and high-impact applications."
+      }
+    ]
+  },
+  "freelance": {
+    "title": "I also turn ideas into digital products.",
+    "description": "If you need to bring an idea to life, automate a process, create a landing page, build a system, integrate tools or use AI for productivity, I can help turn it into a clear, functional solution ready to grow.",
+    "services": [
+      "Professional landing pages",
+      "Custom web systems",
+      "Admin dashboards",
+      "APIs and integrations",
+      "Python automations",
+      "AI solutions",
+      "WhatsApp, n8n or external tool integrations",
+      "MVPs and digital products"
+    ],
+    "cta": "Request a quote"
+  },
+  "contact": {
+    "title": "Let's build something solid, scalable and ready to grow?",
+    "description": "I'm open to strategic conversations about new opportunities at companies, partnerships and freelance projects — especially when they involve full stack development, integrations, automations, corporate systems, cloud, AI and digital products. I'm currently working at Claro and remain open to projects and opportunities that align professionally.",
+    "cta": {
+      "contact": "Get in touch",
+      "linkedin": "View LinkedIn",
+      "github": "View GitHub",
+      "cv": "Download resume",
+      "quote": "Request a quote"
+    }
+  },
+  "footer": {
+    "tagline": "Building reliable systems for real problems.",
+    "email": "Email",
+    "whatsapp": "WhatsApp"
+  },
+  "status": {
+    "online": "Online",
+    "running": "Running",
+    "stable": "Stable",
+    "active": "Active",
+    "monitored": "Monitored"
+  }
+}
